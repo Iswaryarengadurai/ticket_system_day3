@@ -1,0 +1,6 @@
+com\ticket_system\models\Ticket.class
+com\ticket_system\utils\ErrorLogger.class
+com\ticket_system\services\TicketService.class
+com\ticket_system\exceptions\InvalidDataException.class
+com\ticket_system\models\User.class
+com\ticket_system\App.class
